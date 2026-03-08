@@ -1,0 +1,26 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ball Explorer</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="logo">🐉 DRAGON BALL Z</h1>
+
+<div class="controls">
+    <input type="text" id="busqueda" placeholder="Nombre del personaje...">
+    <button onclick="buscar()">BUSCAR</button>
+    <button onclick="mostrarTodos()">VER TODOS</button>
+    <button onclick="verFavoritos()">MIS FAVORITOS ⭐</button>
+</div>
+
+<div id="contenedor" class="grid"></div>
+
+</body>
+</html>

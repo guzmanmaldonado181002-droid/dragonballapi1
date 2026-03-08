@@ -1,0 +1,180 @@
+/* ===============================
+   RESET Y CONFIGURACIÓN BASE
+=================================*/
+
+html{
+    box-sizing: border-box;
+    font-size: 62.5%; 
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ===============================
+   FUENTES Y BODY
+=================================*/
+
+body{
+    margin: 0;
+    font-family: "Raleway", "Segoe UI", sans-serif;
+    font-size: 1.6rem;
+    line-height: 2;
+    background: linear-gradient(135deg,#ffcc00,#ff6600);
+    text-align: center;
+}
+
+/* ===============================
+   TIPOGRAFÍA
+=================================*/
+
+h1, h2, h3 {
+    font-family: "Playfair Display", serif;
+    margin: 0 0 5rem;
+}
+
+h1 { font-size: 5rem; }
+h2 { font-size: 4rem; }
+h3 { font-size: 3rem; }
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+/* ===============================
+   UTILIDADES
+=================================*/
+
+.text-center{
+    text-align: center;
+}
+
+.contenedor{
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+/* ===============================
+   LOGO
+=================================*/
+
+.logo{
+    color: white;
+    margin: 2.5rem 0;
+    font-size: 3.8rem;
+}
+
+/* ===============================
+   CONTROLES (INPUTS Y BOTONES)
+=================================*/
+
+.controls{
+    margin-bottom: 2rem;
+}
+
+input{
+    padding: 1rem;
+    width: 22rem;
+    border-radius: 2.5rem;
+    border: none;
+    outline: none;
+}
+
+button{
+    padding: 1rem 1.8rem;
+    border: none;
+    border-radius: 2.5rem;
+    background: #e60000;
+    color: white;
+    cursor: pointer;
+    margin: 0.5rem;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.05);
+    background: #b30000;
+}
+
+/* ===============================
+   GRID DE TARJETAS
+=================================*/
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(25rem,1fr));
+    gap: 2rem;
+    padding: 3rem;
+}
+
+/* ===============================
+   TARJETAS
+=================================*/
+
+.card{
+    background: white;
+    border-radius: 2rem;
+    padding: 2rem;
+    box-shadow: 0 0.8rem 1.5rem rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-0.5rem);
+}
+
+.card img{
+    width: 15rem;
+    height: 18rem;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+/* ===============================
+   FOOTER
+=================================*/
+
+.site-footer{
+    padding: 5rem 0;
+    margin-top: 10rem;
+}
+
+.grid-footer{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+
+/* ===============================
+   RESPONSIVE
+=================================*/
+
+@media(max-width: 992px){
+
+    .grid{
+        grid-template-columns: repeat(auto-fill,minmax(20rem,1fr));
+    }
+
+    .grid-footer{
+        grid-template-columns: repeat(1, 1fr);
+        text-align: center;
+    }
+}
+
+@media(max-width: 600px){
+
+    h1{ font-size: 3rem; }
+    h2{ font-size: 2.5rem; }
+
+    .grid{
+        grid-template-columns: 1fr;
+    }
+}
